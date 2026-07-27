@@ -1,0 +1,106 @@
+<svg width="400" height="850" viewBox="0 0 400 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Card Frame -->
+  <rect width="400" height="850" rx="32" fill="#F4F7FE"/>
+
+  <!-- Top Breadcrumb & Header -->
+  <g transform="translate(24, 30)">
+    <text x="0" y="0" fill="#707EAE" font-family="sans-serif" font-size="13" font-weight="500">Main Pages / Users / User Reports</text>
+    <text x="0" y="32" fill="#1B2559" font-family="sans-serif" font-size="28" font-weight="800">User Reports</text>
+  </g>
+
+  <!-- Top Search & Avatar Bar -->
+  <g transform="translate(24, 90)">
+    <rect width="352" height="52" rx="26" fill="white" shadow="0 4px 12px rgba(0,0,0,0.05)"/>
+    <rect width="352" height="52" rx="26" stroke="#E9EDF7"/>
+    <!-- Search Bar Input -->
+    <rect x="12" y="10" width="180" height="32" rx="16" fill="#F4F7FE"/>
+    <text x="40" y="31" fill="#A3AED0" font-family="sans-serif" font-size="13">Search</text>
+    <!-- Circle Icons -->
+    <circle cx="230" cy="26" r="14" fill="#F4F7FE"/>
+    <circle cx="265" cy="26" r="14" fill="#F4F7FE"/>
+    <circle cx="300" cy="26" r="14" fill="#F4F7FE"/>
+    <!-- Avatar -->
+    <circle cx="330" cy="26" r="16" fill="#7551FF"/>
+  </g>
+
+  <!-- Card 1: User Conversion -->
+  <g transform="translate(24, 160)">
+    <rect width="352" height="330" rx="24" fill="white" filter="drop-shadow(0px 10px 30px rgba(112, 126, 174, 0.08))"/>
+    <text x="176" y="45" fill="#1B2559" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">User Conversion</text>
+    <text x="176" y="70" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">Discover your stats, and learn more</text>
+    <text x="176" y="88" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">about your business users</text>
+
+    <!-- Donut Chart Circle (68%) -->
+    <circle cx="176" cy="165" r="55" stroke="#E9EDF7" stroke-width="14" fill="none"/>
+    <circle cx="176" cy="165" r="55" stroke="#7551FF" stroke-width="14" fill="none" stroke-dasharray="345" stroke-dashoffset="110" stroke-linecap="round"/>
+    <text x="176" y="160" fill="#A3AED0" font-family="sans-serif" font-size="11" text-anchor="middle">Conversion</text>
+    <text x="176" y="180" fill="#1B2559" font-family="sans-serif" font-size="20" font-weight="800" text-anchor="middle">68%</text>
+
+    <!-- Stat Pill Boxes -->
+    <g transform="translate(20, 240)">
+      <rect width="148" height="64" rx="16" fill="#F4F7FE"/>
+      <text x="16" y="24" fill="#A3AED0" font-family="sans-serif" font-size="11" font-weight="600">Est. Users</text>
+      <text x="16" y="48" fill="#1B2559" font-family="sans-serif" font-size="18" font-weight="800">8540</text>
+
+      <rect x="164" width="148" height="64" rx="16" fill="#F4F7FE"/>
+      <text x="180" y="24" fill="#A3AED0" font-family="sans-serif" font-size="11" font-weight="600">Est. Purchases</text>
+      <text x="180" y="48" fill="#1B2559" font-family="sans-serif" font-size="18" font-weight="800">$3.984</text>
+    </g>
+  </g>
+
+  <!-- Card 2: User Activity Bar Chart -->
+  <g transform="translate(24, 510)">
+    <rect width="352" height="310" rx="24" fill="white" filter="drop-shadow(0px 10px 30px rgba(112, 126, 174, 0.08))"/>
+    <text x="24" y="45" fill="#1B2559" font-family="sans-serif" font-size="20" font-weight="700">User Activity</text>
+    <text x="328" y="45" fill="#A3AED0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">Weekly ▾</text>
+
+    <!-- Y Axis Labels & Grid Lines -->
+    <g font-family="sans-serif" font-size="12" fill="#A3AED0">
+      <text x="45" y="90" text-anchor="end">375</text>
+      <line x1="60" y1="86" x2="328" y2="86" stroke="#E9EDF7"/>
+
+      <text x="45" y="130" text-anchor="end">200</text>
+      <line x1="60" y1="126" x2="328" y2="126" stroke="#E9EDF7"/>
+
+      <text x="45" y="170" text-anchor="end">125</text>
+      <line x1="60" y1="166" x2="328" y2="166" stroke="#E9EDF7"/>
+
+      <text x="45" y="210" text-anchor="end">75</text>
+      <line x1="60" y1="206" x2="328" y2="206" stroke="#E9EDF7"/>
+
+      <text x="45" y="250" text-anchor="end">0</text>
+      <line x1="60" y1="246" x2="328" y2="246" stroke="#E9EDF7"/>
+    </g>
+
+    <!-- Bar Columns (S M T W T F) -->
+    <!-- Bar S -->
+    <rect x="80" y="96" width="16" height="150" rx="8" fill="#56CFE1"/>
+    <rect x="80" y="116" width="16" height="130" rx="8" fill="#7551FF"/>
+    <text x="88" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">S</text>
+
+    <!-- Bar M -->
+    <rect x="125" y="146" width="16" height="100" rx="8" fill="#56CFE1"/>
+    <rect x="125" y="176" width="16" height="70" rx="8" fill="#7551FF"/>
+    <text x="133" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">M</text>
+
+    <!-- Bar T -->
+    <rect x="170" y="126" width="16" height="120" rx="8" fill="#56CFE1"/>
+    <rect x="170" y="146" width="16" height="100" rx="8" fill="#7551FF"/>
+    <text x="178" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">T</text>
+
+    <!-- Bar W -->
+    <rect x="215" y="156" width="16" height="90" rx="8" fill="#56CFE1"/>
+    <rect x="215" y="171" width="16" height="75" rx="8" fill="#7551FF"/>
+    <text x="223" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">W</text>
+
+    <!-- Bar T -->
+    <rect x="260" y="131" width="16" height="115" rx="8" fill="#56CFE1"/>
+    <rect x="260" y="161" width="16" height="85" rx="8" fill="#7551FF"/>
+    <text x="268" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">T</text>
+
+    <!-- Bar F -->
+    <rect x="305" y="146" width="16" height="100" rx="8" fill="#56CFE1"/>
+    <rect x="305" y="166" width="16" height="80" rx="8" fill="#7551FF"/>
+    <text x="313" y="270" fill="#A3AED0" font-family="sans-serif" font-size="12" text-anchor="middle">F</text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg width="600" height="550" viewBox="0 0 600 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glow Background -->
+  <circle cx="300" cy="275" r="220" fill="url(#workflowGlow1)" opacity="0.35"/>
+
+  <!-- Widget 1: Project Status (Top Center) -->
+  <g transform="translate(140, 20)">
+    <rect width="260" height="150" rx="16" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <text x="20" y="30" fill="#707EAE" font-family="sans-serif" font-size="11" font-weight="600">Project status</text>
+    <path d="M 20 100 Q 80 50, 140 100 T 240 70" stroke="#7551FF" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Widget 2: Total Projects (Top Right) -->
+  <g transform="translate(420, 40)">
+    <rect width="140" height="90" rx="14" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <text x="16" y="28" fill="#A3AED0" font-family="sans-serif" font-size="10">Total Projects</text>
+    <text x="16" y="55" fill="#1B2559" font-family="sans-serif" font-size="20" font-weight="800">670</text>
+    <text x="16" y="75" fill="#00F5A0" font-family="sans-serif" font-size="10" font-weight="600">+18% Since last month</text>
+  </g>
+
+  <!-- Widget 3: Activity (Left Middle) -->
+  <g transform="translate(40, 180)">
+    <rect width="240" height="70" rx="14" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <text x="16" y="26" fill="#A3AED0" font-family="sans-serif" font-size="10">Activity</text>
+    <text x="16" y="50" fill="#1B2559" font-family="sans-serif" font-size="18" font-weight="800">1,920</text>
+    <text x="75" y="50" fill="#00F5A0" font-family="sans-serif" font-size="10" font-weight="600">+16% Since last month</text>
+    <circle cx="205" cy="35" r="16" fill="#F4F7FE"/>
+  </g>
+
+  <!-- Widget 4: Profit Estimation Donut Chart (Right Middle) -->
+  <g transform="translate(320, 160)">
+    <rect width="240" height="230" rx="20" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <text x="120" y="30" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">Profit Estimation</text>
+    <text x="120" y="48" fill="#A3AED0" font-family="sans-serif" font-size="10" text-anchor="middle">Discover your profit, and learn</text>
+    <circle cx="120" cy="120" r="42" stroke="#E9EDF7" stroke-width="10" fill="none"/>
+    <circle cx="120" cy="120" r="42" stroke="#7551FF" stroke-width="10" fill="none" stroke-dasharray="264" stroke-dashoffset="84" stroke-linecap="round"/>
+    <text x="120" y="125" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">68%</text>
+    <!-- Sub Stats -->
+    <text x="50" y="195" fill="#A3AED0" font-family="sans-serif" font-size="9">Est. Sales</text>
+    <text x="50" y="212" fill="#1B2559" font-family="sans-serif" font-size="13" font-weight="800">1540</text>
+    <text x="150" y="195" fill="#A3AED0" font-family="sans-serif" font-size="9">Est. Profit</text>
+    <text x="150" y="212" fill="#1B2559" font-family="sans-serif" font-size="13" font-weight="800">$3.984</text>
+  </g>
+
+  <!-- Widget 5: Calendar (Bottom Left) -->
+  <g transform="translate(60, 270)">
+    <rect width="230" height="240" rx="20" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <rect x="20" y="15" width="28" height="28" rx="8" fill="#7551FF"/>
+    <text x="115" y="34" fill="#1B2559" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">January 2023</text>
+    <!-- Days Grid -->
+    <g font-family="sans-serif" font-size="10" fill="#A3AED0" text-anchor="middle">
+      <text x="30" y="70">SU</text><text x="60" y="70">MO</text><text x="90" y="70">TU</text><text x="120" y="70">WE</text><text x="150" y="70">TH</text><text x="180" y="70">FR</text><text x="210" y="70">SA</text>
+    </g>
+    <!-- Highlighted Active Date Circle -->
+    <circle cx="120" cy="140" r="14" fill="#7551FF"/>
+    <text x="120" y="144" fill="white" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">18</text>
+  </g>
+
+  <!-- Widget 6: Spendings (Bottom Right) -->
+  <g transform="translate(310, 410)">
+    <rect width="210" height="100" rx="16" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.12))"/>
+    <text x="16" y="28" fill="#A3AED0" font-family="sans-serif" font-size="10">Spendings</text>
+    <text x="16" y="55" fill="#1B2559" font-family="sans-serif" font-size="18" font-weight="800">$1,245</text>
+    <!-- Bar Chart Lines -->
+    <rect x="140" y="50" width="8" height="35" rx="4" fill="#7551FF"/>
+    <rect x="155" y="35" width="8" height="50" rx="4" fill="#7551FF"/>
+    <rect x="170" y="60" width="8" height="25" rx="4" fill="#7551FF"/>
+    <rect x="185" y="30" width="8" height="55" rx="4" fill="#868CFF"/>
+  </g>
+
+  <defs>
+    <radialGradient id="workflowGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 275) rotate(90) scale(220)">
+      <stop stop-color="#FF5E97" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7551FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

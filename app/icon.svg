@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="40" height="40" rx="12" fill="url(#horizonGrad)"/>
+  <circle cx="20" cy="20" r="11" stroke="white" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M12 24C14 20 17 18 20 18C23 18 26 20 28 24" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <defs>
+    <linearGradient id="horizonGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#4318FF"/>
+    </linearGradient>
+  </defs>
+</svg>

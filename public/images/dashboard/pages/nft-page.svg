@@ -1,0 +1,15 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="12" fill="#F4F7FE"/>
+  <!-- Main Large Art Image -->
+  <rect x="15" y="15" width="200" height="230" rx="12" fill="url(#artGrad)"/>
+  <!-- Right Details & Bidding Box -->
+  <rect x="225" y="15" width="160" height="230" rx="12" fill="white"/>
+  <rect x="240" y="120" width="130" height="35" rx="17" fill="#7551FF"/>
+  <defs>
+    <linearGradient id="artGrad" x1="0" y1="0" x2="200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F2FE"/>
+      <stop offset="0.5" stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#FF5E97"/>
+    </linearGradient>
+  </defs>
+</svg>

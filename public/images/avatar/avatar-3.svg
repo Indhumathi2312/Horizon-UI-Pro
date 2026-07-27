@@ -1,0 +1,11 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="30" cy="30" r="30" fill="url(#avatar3_grad)"/>
+  <circle cx="30" cy="22" r="10" fill="white" fill-opacity="0.9"/>
+  <path d="M14 48C14 39.1634 21.1634 32 30 32C38.8366 32 46 39.1634 46 48V52H14V48Z" fill="white" fill-opacity="0.9"/>
+  <defs>
+    <linearGradient id="avatar3_grad" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5E97"/>
+      <stop offset="1" stop-color="#7551FF"/>
+    </linearGradient>
+  </defs>
+</svg>

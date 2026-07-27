@@ -1,0 +1,99 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Window Container -->
+  <rect width="1200" height="700" rx="16" fill="#111C44"/>
+  <rect width="1200" height="700" rx="16" stroke="rgba(255, 255, 255, 0.1)" stroke-width="2"/>
+  
+  <!-- Header Bar -->
+  <rect width="1200" height="50" rx="16" fill="#0B1437"/>
+  <circle cx="30" cy="25" r="6" fill="#FF5E97"/>
+  <circle cx="50" cy="25" r="6" fill="#FFB547"/>
+  <circle cx="70" cy="25" r="6" fill="#00F5A0"/>
+  <text x="100" y="30" fill="#A3AED0" font-family="sans-serif" font-size="14" font-weight="500">Horizon UI Pro — Admin Dashboard &amp; Analytics</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="50" width="220" height="650" fill="#0B1437" fill-opacity="0.8"/>
+  <line x1="220" y1="50" x2="220" y2="700" stroke="rgba(255,255,255,0.06)"/>
+  
+  <!-- Sidebar Navigation Items -->
+  <rect x="20" y="80" width="180" height="40" rx="8" fill="#7551FF"/>
+  <text x="50" y="105" fill="white" font-family="sans-serif" font-size="14" font-weight="600">Main Dashboard</text>
+
+  <rect x="20" y="135" width="180" height="40" rx="8" fill="none"/>
+  <text x="50" y="160" fill="#A3AED0" font-family="sans-serif" font-size="14" font-weight="500">NFT Marketplace</text>
+
+  <rect x="20" y="190" width="180" height="40" rx="8" fill="none"/>
+  <text x="50" y="215" fill="#A3AED0" font-family="sans-serif" font-size="14" font-weight="500">Analytics</text>
+
+  <rect x="20" y="245" width="180" height="40" rx="8" fill="none"/>
+  <text x="50" y="270" fill="#A3AED0" font-family="sans-serif" font-size="14" font-weight="500">User Profile</text>
+
+  <!-- Dashboard Main Grid -->
+  <!-- Top Stats Row -->
+  <g transform="translate(240, 70)">
+    <!-- Stat Card 1 -->
+    <rect width="215" height="100" rx="12" fill="#1B254B" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="35" fill="#A3AED0" font-family="sans-serif" font-size="12">Total Revenue</text>
+    <text x="20" y="68" fill="white" font-family="sans-serif" font-size="24" font-weight="700">$37,500</text>
+    <text x="140" y="68" fill="#00F5A0" font-family="sans-serif" font-size="12" font-weight="600">+24.5%</text>
+
+    <!-- Stat Card 2 -->
+    <rect x="235" width="215" height="100" rx="12" fill="#1B254B" stroke="rgba(255,255,255,0.05)"/>
+    <text x="255" y="35" fill="#A3AED0" font-family="sans-serif" font-size="12">Weekly Spent</text>
+    <text x="255" y="68" fill="white" font-family="sans-serif" font-size="24" font-weight="700">$642.39</text>
+
+    <!-- Stat Card 3 -->
+    <rect x="470" width="215" height="100" rx="12" fill="#1B254B" stroke="rgba(255,255,255,0.05)"/>
+    <text x="490" y="35" fill="#A3AED0" font-family="sans-serif" font-size="12">Active Projects</text>
+    <text x="490" y="68" fill="white" font-family="sans-serif" font-size="24" font-weight="700">142</text>
+
+    <!-- Stat Card 4 -->
+    <rect x="705" width="230" height="100" rx="12" fill="#1B254B" stroke="rgba(255,255,255,0.05)"/>
+    <text x="725" y="35" fill="#A3AED0" font-family="sans-serif" font-size="12">New Clients</text>
+    <text x="725" y="68" fill="white" font-family="sans-serif" font-size="24" font-weight="700">2,840</text>
+  </g>
+
+  <!-- Middle Chart & Graph Section -->
+  <g transform="translate(240, 190)">
+    <!-- Main Area Chart -->
+    <rect width="600" height="280" rx="14" fill="#1B254B"/>
+    <text x="25" y="35" fill="white" font-family="sans-serif" font-size="16" font-weight="600">Weekly Revenue &amp; Traffic Overview</text>
+    <path d="M 30 220 Q 120 120, 220 180 T 420 100 T 570 140 L 570 240 L 30 240 Z" fill="url(#chartGrad)" opacity="0.4"/>
+    <path d="M 30 220 Q 120 120, 220 180 T 420 100 T 570 140" stroke="#7551FF" stroke-width="4" fill="none"/>
+
+    <!-- Bar Chart Card -->
+    <rect x="620" width="315" height="280" rx="14" fill="#1B254B"/>
+    <text x="640" y="35" fill="white" font-family="sans-serif" font-size="16" font-weight="600">Daily Conversion</text>
+    <rect x="645" y="100" width="20" height="140" rx="4" fill="#7551FF"/>
+    <rect x="685" y="70" width="20" height="170" rx="4" fill="#868CFF"/>
+    <rect x="725" y="120" width="20" height="120" rx="4" fill="#7551FF"/>
+    <rect x="765" y="50" width="20" height="190" rx="4" fill="#00F2FE"/>
+    <rect x="805" y="90" width="20" height="150" rx="4" fill="#7551FF"/>
+    <rect x="845" y="130" width="20" height="110" rx="4" fill="#868CFF"/>
+    <rect x="885" y="80" width="20" height="160" rx="4" fill="#7551FF"/>
+  </g>
+
+  <!-- Bottom Projects & Tasks Section -->
+  <g transform="translate(240, 490)">
+    <rect width="935" height="180" rx="14" fill="#1B254B"/>
+    <text x="25" y="35" fill="white" font-family="sans-serif" font-size="16" font-weight="600">Top Performing Modules</text>
+    <rect x="25" y="60" width="885" height="35" rx="6" fill="#111C44"/>
+    <text x="45" y="82" fill="#A3AED0" font-family="sans-serif" font-size="12">Module Name</text>
+    <text x="300" y="82" fill="#A3AED0" font-family="sans-serif" font-size="12">Category</text>
+    <text x="500" y="82" fill="#A3AED0" font-family="sans-serif" font-size="12">Progress</text>
+    <text x="750" y="82" fill="#A3AED0" font-family="sans-serif" font-size="12">Status</text>
+
+    <!-- Row 1 -->
+    <text x="45" y="125" fill="white" font-family="sans-serif" font-size="14" font-weight="500">Horizon Pro UI Kit</text>
+    <text x="300" y="125" fill="#A3AED0" font-family="sans-serif" font-size="14">Design System</text>
+    <rect x="500" y="115" width="180" height="10" rx="5" fill="#111C44"/>
+    <rect x="500" y="115" width="145" height="10" rx="5" fill="#7551FF"/>
+    <text x="750" y="125" fill="#00F5A0" font-family="sans-serif" font-size="14" font-weight="600">Approved</text>
+  </g>
+
+  <defs>
+    <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7551FF"/>
+      <stop offset="100%" stop-color="#1B254B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

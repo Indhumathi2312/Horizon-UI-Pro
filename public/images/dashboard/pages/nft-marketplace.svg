@@ -1,0 +1,16 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="12" fill="#F4F7FE"/>
+  <!-- Banner Hero NFT Card -->
+  <rect x="15" y="15" width="240" height="110" rx="10" fill="url(#nftBGrad)"/>
+  <!-- Top Creators Right Bar -->
+  <rect x="265" y="15" width="120" height="230" rx="10" fill="white"/>
+  <!-- Grid Cards Bottom -->
+  <rect x="15" y="135" width="115" height="110" rx="10" fill="white"/>
+  <rect x="140" y="135" width="115" height="110" rx="10" fill="white"/>
+  <defs>
+    <linearGradient id="nftBGrad" x1="0" y1="0" x2="240" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#868CFF"/>
+      <stop offset="1" stop-color="#4318FF"/>
+    </linearGradient>
+  </defs>
+</svg>
