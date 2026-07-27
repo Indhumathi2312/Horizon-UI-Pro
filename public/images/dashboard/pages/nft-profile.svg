@@ -1,0 +1,16 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="12" fill="#F4F7FE"/>
+  <!-- Top Profile Banner -->
+  <rect x="15" y="15" width="370" height="70" rx="10" fill="url(#pBannerGrad)"/>
+  <circle cx="200" cy="85" r="24" fill="white" stroke="#F4F7FE" stroke-width="4"/>
+  <!-- NFT Items Row -->
+  <rect x="15" y="125" width="115" height="120" rx="10" fill="white"/>
+  <rect x="142" y="125" width="115" height="120" rx="10" fill="white"/>
+  <rect x="270" y="125" width="115" height="120" rx="10" fill="white"/>
+  <defs>
+    <linearGradient id="pBannerGrad" x1="0" y1="0" x2="370" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5E97"/>
+      <stop offset="1" stop-color="#868CFF"/>
+    </linearGradient>
+  </defs>
+</svg>

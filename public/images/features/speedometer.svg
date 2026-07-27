@@ -1,0 +1,16 @@
+<svg width="180" height="100" viewBox="0 0 180 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Arc Gauge Background -->
+  <path d="M 20 90 A 70 70 0 0 1 160 90" stroke="#E9EDF7" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <!-- Arc Gauge Gradient (Blue to Pink) -->
+  <path d="M 20 90 A 70 70 0 0 1 150 60" stroke="url(#gaugeGrad)" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <!-- Needle -->
+  <circle cx="90" cy="85" r="8" fill="#1B2559"/>
+  <line x1="90" y1="85" x2="135" y2="45" stroke="#1B2559" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="gaugeGrad" x1="20" y1="90" x2="160" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F2FE"/>
+      <stop offset="0.5" stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#FF5E97"/>
+    </linearGradient>
+  </defs>
+</svg>

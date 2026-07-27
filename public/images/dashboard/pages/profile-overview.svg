@@ -1,0 +1,11 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="12" fill="#F4F7FE"/>
+  <!-- Banner Avatar Card -->
+  <rect x="15" y="15" width="150" height="230" rx="10" fill="white"/>
+  <rect x="15" y="15" width="150" height="60" rx="10" fill="#7551FF"/>
+  <circle cx="90" cy="75" r="22" fill="#111C44" stroke="white" stroke-width="3"/>
+  <!-- General Info Card -->
+  <rect x="175" y="15" width="210" height="110" rx="10" fill="white"/>
+  <!-- Storage Card -->
+  <rect x="175" y="135" width="210" height="110" rx="10" fill="white"/>
+</svg>

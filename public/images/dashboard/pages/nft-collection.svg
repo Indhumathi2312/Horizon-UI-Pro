@@ -1,0 +1,9 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="12" fill="#F4F7FE"/>
+  <!-- Top Collection Header Banner -->
+  <rect x="15" y="15" width="370" height="100" rx="10" fill="white"/>
+  <!-- Collection Cards Grid -->
+  <rect x="15" y="125" width="115" height="120" rx="10" fill="white"/>
+  <rect x="142" y="125" width="115" height="120" rx="10" fill="white"/>
+  <rect x="270" y="125" width="115" height="120" rx="10" fill="white"/>
+</svg>

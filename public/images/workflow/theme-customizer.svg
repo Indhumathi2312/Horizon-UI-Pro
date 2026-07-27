@@ -1,0 +1,81 @@
+<svg width="600" height="550" viewBox="0 0 600 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft Glow Backdrop -->
+  <circle cx="300" cy="275" r="220" fill="url(#workflowGlow3)" opacity="0.35"/>
+
+  <!-- Main Theme Customizer Canvas Container -->
+  <g transform="translate(40, 30)">
+    <rect width="520" height="490" rx="24" fill="white" filter="drop-shadow(0px 20px 40px rgba(112, 126, 174, 0.15))"/>
+
+    <!-- Mac Control Dots -->
+    <circle cx="30" cy="25" r="5" fill="#FF5E97"/>
+    <circle cx="45" cy="25" r="5" fill="#FFB547"/>
+    <circle cx="60" cy="25" r="5" fill="#00F5A0"/>
+
+    <!-- Mode Section -->
+    <text x="25" y="65" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="700">Mode</text>
+    <g transform="translate(25, 80)">
+      <!-- Light Mode Option -->
+      <rect width="225" height="110" rx="14" fill="#F4F7FE" stroke="#7551FF" stroke-width="2"/>
+      <text x="20" y="30" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="700">Light</text>
+      <circle cx="200" cy="25" r="8" fill="#7551FF"/>
+      <rect x="20" y="45" width="185" height="45" rx="8" fill="white"/>
+
+      <!-- Dark Mode Option -->
+      <rect x="245" width="225" height="110" rx="14" fill="#F4F7FE" stroke="#E9EDF7"/>
+      <text x="265" y="30" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="700">Dark</text>
+      <circle cx="445" cy="25" r="8" fill="#E9EDF7"/>
+      <rect x="265" y="45" width="185" height="45" rx="8" fill="#111C44"/>
+    </g>
+
+    <!-- Sidebar Section -->
+    <text x="25" y="225" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="700">Sidebar</text>
+    <g transform="translate(25, 240)">
+      <!-- Default Sidebar -->
+      <rect width="225" height="110" rx="14" fill="#F4F7FE" stroke="#7551FF" stroke-width="2"/>
+      <text x="20" y="30" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="700">Default</text>
+      <circle cx="200" cy="25" r="8" fill="#7551FF"/>
+      <rect x="20" y="45" width="40" height="50" rx="6" fill="#7551FF"/>
+      <rect x="70" y="45" width="135" height="50" rx="6" fill="white"/>
+
+      <!-- Minimized Sidebar -->
+      <rect x="245" width="225" height="110" rx="14" fill="#F4F7FE" stroke="#E9EDF7"/>
+      <text x="265" y="30" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="700">Minimized</text>
+      <circle cx="445" cy="25" r="8" fill="#E9EDF7"/>
+      <rect x="265" y="45" width="15" height="50" rx="4" fill="#7551FF"/>
+      <rect x="290" y="45" width="160" height="50" rx="6" fill="white"/>
+    </g>
+
+    <!-- Floating Contrast Overlay Card (Top Right) -->
+    <g transform="translate(300, -10)">
+      <rect width="200" height="90" rx="16" fill="white" filter="drop-shadow(0px 10px 25px rgba(112, 126, 174, 0.15))"/>
+      <text x="16" y="24" fill="#A3AED0" font-family="sans-serif" font-size="9" font-weight="700">Contrast</text>
+      <rect x="16" y="35" width="78" height="40" rx="8" fill="#F4F7FE" stroke="#7551FF"/>
+      <text x="24" y="58" fill="#7551FF" font-family="sans-serif" font-size="10" font-weight="700">Transparent</text>
+
+      <rect x="104" y="35" width="78" height="40" rx="8" fill="#F4F7FE"/>
+      <text x="125" y="58" fill="#1B2559" font-family="sans-serif" font-size="10" font-weight="600">Filled</text>
+    </g>
+
+    <!-- Color Presets Floating Overlay Card (Bottom Left) -->
+    <g transform="translate(-15, 360)">
+      <rect width="220" height="110" rx="16" fill="white" filter="drop-shadow(0px 10px 25px rgba(117,81,255,0.25))"/>
+      <text x="16" y="24" fill="#A3AED0" font-family="sans-serif" font-size="9" font-weight="700">Color presets</text>
+      <!-- Row 1 Palette Dots -->
+      <circle cx="35" cy="50" r="10" fill="#7551FF"/>
+      <circle cx="75" cy="50" r="10" fill="#00F5A0"/>
+      <circle cx="115" cy="50" r="10" fill="#FFB547"/>
+
+      <!-- Row 2 Palette Dots -->
+      <circle cx="35" cy="85" r="10" fill="#FF5E97"/>
+      <circle cx="75" cy="85" r="10" fill="#00F2FE"/>
+      <circle cx="115" cy="85" r="10" fill="#00F5A0"/>
+    </g>
+  </g>
+
+  <defs>
+    <radialGradient id="workflowGlow3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 275) rotate(90) scale(220)">
+      <stop stop-color="#FF5E97" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7551FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

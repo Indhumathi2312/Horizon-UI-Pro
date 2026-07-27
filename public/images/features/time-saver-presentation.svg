@@ -1,0 +1,150 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft Glow Backdrop -->
+  <circle cx="600" cy="500" r="350" fill="url(#glowPink)" opacity="0.4"/>
+
+  <!-- Desktop Main Dashboard Background Container -->
+  <g transform="translate(40, 60)">
+    <rect width="900" height="620" rx="20" fill="white" filter="drop-shadow(0px 20px 40px rgba(112, 126, 174, 0.15))"/>
+
+    <!-- Mac Window Control Dots -->
+    <circle cx="30" cy="25" r="5" fill="#FF5E97"/>
+    <circle cx="45" cy="25" r="5" fill="#FFB547"/>
+    <circle cx="60" cy="25" r="5" fill="#00F5A0"/>
+
+    <!-- Sidebar -->
+    <rect x="0" y="50" width="180" height="570" fill="#FFFFFF"/>
+    <line x1="180" y1="50" x2="180" y2="670" stroke="#F4F7FE" stroke-width="2"/>
+    <text x="24" y="95" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800">HORIZON <tspan fill="#7551FF">PRO</tspan></text>
+    <rect x="16" y="125" width="148" height="36" rx="10" fill="#F4F7FE"/>
+    <text x="45" y="148" fill="#7551FF" font-family="sans-serif" font-size="13" font-weight="700">Dashboards</text>
+
+    <!-- Main Content Header -->
+    <text x="200" y="80" fill="#707EAE" font-family="sans-serif" font-size="11">Main Pages / Users / User Reports</text>
+    <text x="200" y="105" fill="#1B2559" font-family="sans-serif" font-size="22" font-weight="800">User Reports</text>
+
+    <!-- Top KPI Cards -->
+    <g transform="translate(200, 120)">
+      <rect width="150" height="60" rx="12" fill="#F4F7FE"/>
+      <text x="16" y="24" fill="#A3AED0" font-family="sans-serif" font-size="10">Users Active</text>
+      <text x="16" y="45" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800">9420</text>
+
+      <rect x="160" width="150" height="60" rx="12" fill="#F4F7FE"/>
+      <text x="176" y="24" fill="#A3AED0" font-family="sans-serif" font-size="10">Click Events</text>
+      <text x="176" y="45" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800">1753</text>
+
+      <rect x="320" width="150" height="60" rx="12" fill="#F4F7FE"/>
+      <text x="336" y="24" fill="#A3AED0" font-family="sans-serif" font-size="10">Location</text>
+      <text x="336" y="45" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800">USA 🇺🇸</text>
+    </g>
+
+    <!-- Inner Cards Row -->
+    <!-- Donut Chart Box -->
+    <g transform="translate(200, 200)">
+      <rect width="200" height="170" rx="16" fill="white" stroke="#E9EDF7"/>
+      <text x="100" y="30" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">User Conversion</text>
+      <circle cx="100" cy="95" r="35" stroke="#E9EDF7" stroke-width="8" fill="none"/>
+      <circle cx="100" cy="95" r="35" stroke="#7551FF" stroke-width="8" fill="none" stroke-dasharray="220" stroke-dashoffset="70" stroke-linecap="round"/>
+      <text x="100" y="98" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="800" text-anchor="middle">68%</text>
+    </g>
+
+    <!-- User Table Box -->
+    <g transform="translate(415, 200)">
+      <rect width="460" height="170" rx="16" fill="white" stroke="#E9EDF7"/>
+      <text x="20" y="30" fill="#A3AED0" font-family="sans-serif" font-size="10" font-weight="700">USER NAME</text>
+      <text x="180" y="30" fill="#A3AED0" font-family="sans-serif" font-size="10" font-weight="700">EMAIL</text>
+
+      <!-- Row 1 -->
+      <circle cx="30" cy="65" r="12" fill="#7551FF"/>
+      <text x="50" y="69" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="600">Vlad Mihalache</text>
+      <text x="180" y="69" fill="#A3AED0" font-family="sans-serif" font-size="12">vlad@simmmple.com</text>
+
+      <!-- Row 2 -->
+      <circle cx="30" cy="105" r="12" fill="#00F2FE"/>
+      <text x="50" y="109" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="600">Fredy Andrei</text>
+      <text x="180" y="109" fill="#A3AED0" font-family="sans-serif" font-size="12">fredy@simmmple.com</text>
+
+      <!-- Row 3 -->
+      <circle cx="30" cy="145" r="12" fill="#7551FF"/>
+      <text x="50" y="149" fill="#1B2559" font-family="sans-serif" font-size="12" font-weight="600">Anonymous User</text>
+      <text x="180" y="149" fill="#A3AED0" font-family="sans-serif" font-size="12">mark@yahoo.com</text>
+    </g>
+
+    <!-- Bottom User Activity Chart -->
+    <g transform="translate(200, 385)">
+      <rect width="675" height="210" rx="16" fill="white" stroke="#E9EDF7"/>
+      <text x="20" y="30" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="700">User Activity</text>
+      <rect x="20" y="55" width="635" height="135" rx="8" fill="#F4F7FE"/>
+      <!-- Bars -->
+      <rect x="60" y="90" width="16" height="80" rx="6" fill="#7551FF"/>
+      <rect x="140" y="110" width="16" height="60" rx="6" fill="#7551FF"/>
+      <rect x="220" y="80" width="16" height="90" rx="6" fill="#7551FF"/>
+      <rect x="300" y="120" width="16" height="50" rx="6" fill="#7551FF"/>
+      <rect x="380" y="70" width="16" height="100" rx="6" fill="#7551FF"/>
+      <rect x="460" y="100" width="16" height="70" rx="6" fill="#7551FF"/>
+      <rect x="540" y="85" width="16" height="85" rx="6" fill="#7551FF"/>
+    </g>
+
+    <!-- Floating Dark Balance Card - Left Overlay -->
+    <g transform="translate(-20, 470)">
+      <rect width="140" height="140" rx="16" fill="url(#cardGrad)" filter="drop-shadow(0px 10px 25px rgba(117,81,255,0.4))"/>
+      <text x="16" y="30" fill="white" font-family="sans-serif" font-size="14" font-weight="800">$3942.58</text>
+      <text x="16" y="48" fill="#A3AED0" font-family="sans-serif" font-size="9">Total balance</text>
+      <path d="M 16 100 Q 40 70, 70 90 T 124 75" stroke="#00F2FE" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Floating Mobile User Reports View - Right Overlay -->
+  <g transform="translate(800, 40)">
+    <rect width="360" height="660" rx="30" fill="#F4F7FE" stroke="white" stroke-width="6" filter="drop-shadow(0px 25px 50px rgba(112, 126, 174, 0.25))"/>
+    
+    <!-- Mobile User Reports Mockup Content -->
+    <text x="20" y="40" fill="#707EAE" font-family="sans-serif" font-size="11">Main Pages / Users / User Reports</text>
+    <text x="20" y="65" fill="#1B2559" font-family="sans-serif" font-size="20" font-weight="800">User Reports</text>
+    
+    <!-- Mobile Conversion Card -->
+    <g transform="translate(20, 85)">
+      <rect width="320" height="250" rx="20" fill="white" filter="drop-shadow(0px 5px 15px rgba(0,0,0,0.04))"/>
+      <text x="160" y="35" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">User Conversion</text>
+      <text x="160" y="52" fill="#A3AED0" font-family="sans-serif" font-size="10" text-anchor="middle">Discover your stats, and learn more</text>
+      
+      <!-- Donut Circle -->
+      <circle cx="160" cy="120" r="40" stroke="#E9EDF7" stroke-width="10" fill="none"/>
+      <circle cx="160" cy="120" r="40" stroke="#7551FF" stroke-width="10" fill="none" stroke-dasharray="250" stroke-dashoffset="80" stroke-linecap="round"/>
+      <text x="160" y="125" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">68%</text>
+
+      <!-- Stat Pills -->
+      <rect x="20" y="180" width="130" height="50" rx="12" fill="#F4F7FE"/>
+      <text x="32" y="200" fill="#A3AED0" font-family="sans-serif" font-size="9">Est. Users</text>
+      <text x="32" y="218" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="800">8540</text>
+
+      <rect x="170" y="180" width="130" height="50" rx="12" fill="#F4F7FE"/>
+      <text x="182" y="200" fill="#A3AED0" font-family="sans-serif" font-size="9">Est. Purchases</text>
+      <text x="182" y="218" fill="#1B2559" font-family="sans-serif" font-size="14" font-weight="800">$3.984</text>
+    </g>
+
+    <!-- Mobile Activity Card -->
+    <g transform="translate(20, 350)">
+      <rect width="320" height="280" rx="20" fill="white" filter="drop-shadow(0px 5px 15px rgba(0,0,0,0.04))"/>
+      <text x="20" y="35" fill="#1B2559" font-family="sans-serif" font-size="16" font-weight="700">User Activity</text>
+      <!-- Bars -->
+      <rect x="40" y="80" width="14" height="150" rx="7" fill="#7551FF"/>
+      <rect x="85" y="120" width="14" height="110" rx="7" fill="#7551FF"/>
+      <rect x="130" y="95" width="14" height="135" rx="7" fill="#7551FF"/>
+      <rect x="175" y="140" width="14" height="90" rx="7" fill="#7551FF"/>
+      <rect x="220" y="105" width="14" height="125" rx="7" fill="#7551FF"/>
+      <rect x="265" y="115" width="14" height="115" rx="7" fill="#7551FF"/>
+    </g>
+  </g>
+
+  <defs>
+    <radialGradient id="glowPink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 500) rotate(90) scale(350)">
+      <stop stop-color="#FF5E97" stop-opacity="0.3"/>
+      <stop offset="0.7" stop-color="#7551FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#4318FF"/>
+    </linearGradient>
+  </defs>
+</svg>
