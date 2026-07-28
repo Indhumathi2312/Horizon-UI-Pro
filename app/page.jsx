@@ -1,13 +1,15 @@
+import React from 'react';
 import Navbar from '@/components/layout/Navbar';
-import Hero from '@/components/home/Hero';
-import AdaptiveSection from '@/components/home/AdaptiveSection';
-import Features from '@/components/home/Features';
-import WorkflowSection from '@/components/home/WorkflowSection';
-import DashboardPreview from '@/components/home/DashboardPreview';
-import Testimonials from '@/components/home/Testimonials';
-import Pricing from '@/components/home/Pricing';
-import FAQ from '@/components/home/FAQ';
-import CTA from '@/components/home/CTA';
+import HeroSection from '@/components/home/HeroSection';
+import ExtendedTeamSection from '@/components/home/ExtendedTeamSection';
+import ServicesSection from '@/components/home/ServicesSection';
+import WhyIndiaSection from '@/components/home/WhyIndiaSection';
+import HowWeWorkSection from '@/components/home/HowWeWorkSection';
+import MeetTheTeamSection from '@/components/home/MeetTheTeamSection';
+import TestimonialsSection from '@/components/home/TestimonialsSection';
+import FlatPricingSection from '@/components/home/FlatPricingSection';
+import FAQSection from '@/components/home/FAQSection';
+import BookAuditSection from '@/components/home/BookAuditSection';
 import Footer from '@/components/layout/Footer';
 
 export default function HomePage() {
@@ -18,32 +20,35 @@ export default function HomePage() {
 
       {/* Main Page Content */}
       <main>
-        {/* 1. Hero Section & Partner Social Proof */}
-        <Hero />
+        {/* 1. HERO: Senior Growth & Technology Studio for U.S. Companies */}
+        <HeroSection />
 
-        {/* 2. Adaptive Time-Saver Section */}
-        <AdaptiveSection />
+        {/* 2. SERVICES: Every Growth Function Under One Senior Roof */}
+        <ServicesSection />
 
-        {/* 3. Main Features Grid */}
-        <Features />
+        {/* 3. WHY INDIA / ADVANTAGE: U.S. Companies Build With An India Team On Purpose */}
+        <WhyIndiaSection />
 
-        {/* 4. Workflow Section (Save Thousands of Coding Hours) */}
-        <WorkflowSection />
+        {/* 4. EXTENDED TEAM: One Senior Studio Built to a U.S. Standard */}
+        <ExtendedTeamSection />
 
-        {/* 5. Interactive Dashboard Preview */}
-        <DashboardPreview />
+        {/* 5. HOW WE WORK: 4 Simple Steps, Evidence Loop & 8 AI Dashboards */}
+        <HowWeWorkSection />
 
-        {/* 6. Developer Reviews & Testimonials */}
-        <Testimonials />
+        {/* 6. MEET THE TEAM: The Marketing Team Your U.S. Business Wants */}
+        <MeetTheTeamSection />
 
-        {/* 7. Pricing Plans */}
-        <Pricing />
+        {/* 7. CLIENT SUCCESS & REVIEWS: Verified Reviews & Case Studies */}
+        <TestimonialsSection />
 
-        {/* 8. FAQ Accordion */}
-        <FAQ />
+        {/* 8. FLAT PRICING: Flat Pricing, No Games. Built for U.S. Growth */}
+        <FlatPricingSection />
 
-        {/* 9. Bottom CTA Banner */}
-        <CTA />
+        {/* 8. FAQ: Frequently Asked Questions & Answers */}
+        <FAQSection />
+
+        {/* 9. BOOK AUDIT: Tell Us What You Are Trying to Grow in the U.S. */}
+        <BookAuditSection />
       </main>
 
       {/* Footer */}

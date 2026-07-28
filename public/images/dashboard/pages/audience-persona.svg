@@ -1,0 +1,76 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Card Container -->
+  <rect width="800" height="500" rx="24" fill="#0B1437"/>
+  <rect width="800" height="500" rx="24" fill="url(#bg_glow)" fill-opacity="0.15"/>
+  
+  <!-- Header Bar -->
+  <rect x="24" y="24" width="752" height="48" rx="12" fill="#111C44" stroke="#2B3674" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="6" fill="#FF5E97"/>
+  <circle cx="68" cy="48" r="6" fill="#FFB800"/>
+  <circle cx="88" cy="48" r="6" fill="#01B574"/>
+  <text x="114" y="53" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Advait AI — Audience Persona &amp; Demographic Intelligence</text>
+
+  <!-- Left Sidebar / Persona Card -->
+  <rect x="24" y="88" width="240" height="388" rx="16" fill="#111C44" stroke="#2B3674" stroke-width="1.5"/>
+  <circle cx="144" cy="148" r="36" fill="url(#avatar_grad)"/>
+  <text x="144" y="154" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">AI</text>
+
+  <text x="144" y="206" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Enterprise Buyer Persona</text>
+  <text x="144" y="226" fill="#707EAE" font-family="system-ui, sans-serif" font-size="12" font-weight="500" text-anchor="middle">CMO &amp; Tech Decision Makers</text>
+
+  <!-- Persona Stat Pills -->
+  <rect x="40" y="250" width="208" height="36" rx="8" fill="#1B254B"/>
+  <text x="52" y="273" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="12">High Intent Cluster</text>
+  <text x="236" y="273" fill="#01B574" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="end">94.8%</text>
+
+  <rect x="40" y="298" width="208" height="36" rx="8" fill="#1B254B"/>
+  <text x="52" y="321" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="12">Conversion Affinity</text>
+  <text x="236" y="321" fill="#7551FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="end">8.4X</text>
+
+  <rect x="40" y="346" width="208" height="36" rx="8" fill="#1B254B"/>
+  <text x="52" y="369" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="12">Avg Deal Size</text>
+  <text x="236" y="369" fill="#FFB800" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="end">$45,000</text>
+
+  <!-- Right Section: Demographic Clusters & Graphs -->
+  <rect x="280" y="88" width="496" height="230" rx="16" fill="#111C44" stroke="#2B3674" stroke-width="1.5"/>
+  <text x="304" y="120" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Demographic &amp; Interest Clusters</text>
+
+  <!-- Donut Chart & Legend -->
+  <circle cx="380" cy="200" r="60" fill="none" stroke="#1B254B" stroke-width="20"/>
+  <circle cx="380" cy="200" r="60" fill="none" stroke="#7551FF" stroke-width="20" stroke-dasharray="240 377" stroke-dashoffset="0"/>
+  <circle cx="380" cy="200" r="60" fill="none" stroke="#39B8FF" stroke-width="20" stroke-dasharray="100 377" stroke-dashoffset="-240"/>
+  <circle cx="380" cy="200" r="60" fill="none" stroke="#FF5E97" stroke-width="20" stroke-dasharray="37 377" stroke-dashoffset="-340"/>
+  <text x="380" y="206" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="800" text-anchor="middle">100K+</text>
+
+  <!-- Cluster Legend -->
+  <rect x="480" y="145" width="12" height="12" rx="3" fill="#7551FF"/>
+  <text x="500" y="156" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="13">B2B SaaS Executives (64%)</text>
+
+  <rect x="480" y="177" width="12" height="12" rx="3" fill="#39B8FF"/>
+  <text x="500" y="188" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="13">E-Commerce Founders (26%)</text>
+
+  <rect x="480" y="209" width="12" height="12" rx="3" fill="#FF5E97"/>
+  <text x="500" y="220" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="13">Enterprise Marketing Leads (10%)</text>
+
+  <!-- Bottom Widget Grid -->
+  <rect x="280" y="334" width="240" height="142" rx="16" fill="#111C44" stroke="#2B3674" stroke-width="1.5"/>
+  <text x="300" y="364" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="13">AI Match Accuracy</text>
+  <text x="300" y="400" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">98.6%</text>
+  <text x="300" y="430" fill="#01B574" font-family="system-ui, sans-serif" font-size="12" font-weight="600">↑ 12.4% vs last month</text>
+
+  <rect x="536" y="334" width="240" height="142" rx="16" fill="#111C44" stroke="#2B3674" stroke-width="1.5"/>
+  <text x="556" y="364" fill="#A3AED0" font-family="system-ui, sans-serif" font-size="13">Active Segment Reach</text>
+  <text x="556" y="400" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">1.42M</text>
+  <text x="556" y="430" fill="#7551FF" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Verified High-Intent Leads</text>
+
+  <defs>
+    <radialGradient id="bg_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 250) rotate(90) scale(250 400)">
+      <stop stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#7551FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="avatar_grad" x1="108" y1="112" x2="180" y2="184" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7551FF"/>
+      <stop offset="1" stop-color="#39B8FF"/>
+    </linearGradient>
+  </defs>
+</svg>

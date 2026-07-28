@@ -42,27 +42,20 @@ export default function Navbar() {
       }`}
     >
       <Container className="flex items-center justify-between">
-        {/* Left: Brand Logo & PRO Badge */}
+        {/* Left: Official Advait Labs Brand Logo */}
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="relative w-9 h-9 transition-transform group-hover:scale-105">
+          <div className="relative w-44 h-9 transition-transform group-hover:scale-105">
             <Image
-              src="/images/logos/horizon-logo.svg"
-              alt="Horizon UI Logo"
+              src="/images/logos/advait-labs-logo.png"
+              alt="Advait Labs"
               fill
-              className="object-contain"
+              className="object-contain object-left transition-all duration-300"
+              style={{
+                filter: isScrolled ? 'none' : 'brightness(0) invert(1)',
+              }}
               priority
             />
           </div>
-          <span
-            className={`text-xl font-extrabold tracking-tight flex items-center gap-2 transition-colors duration-300 ${
-              isScrolled ? 'text-navy-900' : 'text-white'
-            }`}
-          >
-            HorizonUI
-          </span>
-          <span className="bg-[#7551FF] text-white text-[10px] font-extrabold px-2 py-0.5 rounded-md uppercase tracking-wider shadow-sm ml-0.5">
-            PRO
-          </span>
         </Link>
 
         {/* Center: Desktop Navigation Links with Dropdowns */}

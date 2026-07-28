@@ -9,42 +9,41 @@ const inter = Inter({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://horizon-ui.com'),
-  title: 'Horizon UI PRO - Trendiest Premium React & Next.js Admin Dashboard Template',
+  metadataBase: new URL('https://usa.advaitlabs.com'),
+  title: 'Advait Labs | World-Class Digital Marketing, Web & Software Studio',
   description:
-    'Discover the trendiest premium React & Next.js Admin Template seamlessly integrated with Tailwind CSS & Figma. Sleek dark mode design and 400+ reusable components!',
+    'Advait Labs is a senior growth and technology studio for ambitious U.S. companies. Digital marketing, AI SEO, PPC, web development, and custom software tied directly to revenue.',
   keywords: [
-    'horizon ui',
-    'horizon ui pro',
-    'react admin template',
-    'nextjs dashboard',
-    'tailwind css admin template',
-    'dark mode UI kit',
-    'admin dashboard',
-    'figma design tokens',
+    'advait labs',
+    'digital marketing agency',
+    'ai seo cite framework',
+    'google ads ppc',
+    'web development',
+    'shopify ecommerce',
+    'cro web design',
   ],
   icons: {
     icon: [
-      { url: '/images/logos/horizon-logo.svg', type: 'image/svg+xml' },
+      { url: '/site-favi-icon.png', type: 'image/png' },
     ],
-    shortcut: ['/images/logos/horizon-logo.svg'],
+    shortcut: ['/site-favi-icon.png'],
     apple: [
-      { url: '/images/logos/horizon-logo.svg', type: 'image/svg+xml' },
+      { url: '/site-favi-icon.png', type: 'image/png' },
     ],
   },
-  authors: [{ name: 'Horizon UI Team' }],
+  authors: [{ name: 'Advait Labs Team' }],
   openGraph: {
-    title: 'Horizon UI PRO - Trendiest Premium React & Next.js Admin Dashboard Template',
+    title: 'Advait Labs | World-Class Digital Marketing, Web & Software Studio',
     description:
-      'Sleek dark mode design, 400+ components, 30+ ready-to-use pages built with Next.js App Router and Tailwind CSS.',
-    url: 'https://horizon-ui.com/pro',
-    siteName: 'Horizon UI Pro',
+      'Engineered to scale. Senior operators, U.S.-calibre work, and consistent execution that keeps moving while you sleep.',
+    url: 'https://usa.advaitlabs.com',
+    siteName: 'Advait Labs',
     images: [
       {
-        url: '/images/dashboard/dashboard-preview.svg',
+        url: '/images/hero/hero-marketing.png',
         width: 1200,
         height: 630,
-        alt: 'Horizon UI Pro Presentation',
+        alt: 'Advait Labs Presentation',
       },
     ],
     locale: 'en_US',
@@ -52,11 +51,11 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Horizon UI PRO - Trendiest Premium React & Next.js Admin Dashboard Template',
+    title: 'Advait Labs | World-Class Digital Marketing, Web & Software Studio',
     description:
-      'Discover Horizon UI PRO sleek dark mode design and 400+ components with Tailwind CSS & Next.js.',
-    creator: '@horizon_ui',
-    images: ['/images/dashboard/dashboard-preview.svg'],
+      'Senior growth and technology studio for ambitious U.S. companies. Working while you sleep (IST ⇄ ET).',
+    creator: '@advaitlabs',
+    images: ['/images/hero/hero-marketing.png'],
   },
 };
 
@@ -64,8 +63,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`scroll-smooth ${inter.variable}`}>
       <head>
-        <link rel="icon" href="/images/logos/horizon-logo.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/images/logos/horizon-logo.svg" />
+        <link rel="icon" href="/site-favi-icon.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/site-favi-icon.png" />
       </head>
       <body className="bg-navy-900 text-white min-h-screen flex flex-col font-sans antialiased">
         {children}

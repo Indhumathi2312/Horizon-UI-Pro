@@ -37,9 +37,9 @@ export default function FAQ() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#1B2559] tracking-tight max-w-3xl leading-[1.18]"
+            className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#1B2559] tracking-tight max-w-4xl leading-[1.18]"
           >
-            Frequently asked questions
+            Everything You Need to Know About Advait Labs
           </motion.h2>
 
           <motion.p
@@ -49,19 +49,12 @@ export default function FAQ() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-horizonGray-400 text-sm sm:text-base max-w-xl mx-auto mt-4 font-normal leading-relaxed"
           >
-            Looking for something else? Chat with us via{' '}
+            Have additional questions about our AI digital marketing strategies or custom software builds? Contact our strategy directors via{' '}
             <Link
-              href="/"
+              href="#cta"
               className="underline text-[#1B2559] hover:text-[#7551FF] font-semibold transition-colors"
             >
-              hello@simmmple.com
-            </Link>{' '}
-            or solve your situation faster by joining our{' '}
-            <Link
-              href="/"
-              className="underline text-[#1B2559] hover:text-[#7551FF] font-semibold transition-colors"
-            >
-              Discord community
+              hello@advaitlabs.com
             </Link>
             .
           </motion.p>

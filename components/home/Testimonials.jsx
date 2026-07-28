@@ -10,60 +10,60 @@ import Container from '../common/Container';
 const col1Testimonials = [
   {
     id: 1,
-    title: 'The most comprehensive all-in-one dashboard!',
+    title: 'Scaled our ROAS by 320% in under 90 days!',
     quote:
-      '"One of the most comprehensive all-in-one dashboard tools. From account to stats and messages, you have all the necessary examples to start your project. I really love the NFTs pages too!"',
-    name: 'Alexandru Paduraru',
-    role: 'Co-Founder at Creative Tim',
-    avatar: '/images/avatars/avatar-1.svg',
+      '"Advait Labs transformed our digital marketing strategy completely. Their AI audience targeting and performance campaigns drove an unprecedented 3.2X increase in ROAS and cut acquisition costs dramatically."',
+    name: 'Sarah Jenkins',
+    role: 'CMO at NextGen Health',
+    avatar: '/images/avatar/avatar-1.svg',
   },
   {
     id: 2,
-    title: 'A "must to have" tool for any developer.',
+    title: 'The ultimate AI marketing partner for enterprise growth.',
     quote:
-      '"An attractive, clean and very well organized, easy to use and implement in any project. An admin template that can make your workflow easier and help you maintain consistency in your design."',
-    name: 'Martin Stoleru',
-    role: 'Senior UI/UX Designer at Bookr',
-    avatar: '/images/avatars/avatar-2.svg',
+      '"From custom CRM lead automation to organic SEO domination, Advait Labs\' team executes with unmatched precision. Our pipeline qualified leads grew by 180% within 4 months."',
+    name: 'Marcus Vance',
+    role: 'VP of Growth at FinTech Global',
+    avatar: '/images/avatar/avatar-2.svg',
   },
   {
     id: 3,
-    title: 'Useful template that perfectly combines the UI with the UX faster than ever!',
+    title: 'Consistent 10X revenue scaling year-over-year!',
     quote:
-      '"A useful admin template that perfectly combines the UI with UX. The diversity of screens (NFT Page, Car Interface, Smart Home, etc.) helps the user reduce many workdays. For sure, you can broaden your web design horizons with Horizon!"',
-    name: 'Elisa Paduraru',
-    role: 'CDO at Creative Tim',
-    avatar: '/images/avatars/avatar-3.svg',
+      '"Advait Labs combines AI automation with high-converting multi-channel ad campaigns. They delivered our highest revenue quarter in company history."',
+    name: 'Elena Rostova',
+    role: 'Head of Digital at CommerceX',
+    avatar: '/images/avatar/avatar-3.svg',
   },
 ];
 
 const col2Testimonials = [
   {
     id: 4,
-    title: 'Perfect kit for every single software architect.',
+    title: 'Revolutionized our customer acquisition pipeline.',
     quote:
-      '"A must needed kit for every single software architect. It makes your coding life easier and your final product will be blooming. Love how the team strives to make its designs pixel perfect. Attention to details, the smooth effects and flexibility makes Horizon one of the best UI kits available in the market. Steve Jobs would be jealous."',
-    name: 'Paul Gotea',
-    role: 'Managing Partner Clever Capital',
-    avatar: '/images/avatars/avatar-4.svg',
+      '"The AI automation and multi-touch lead scoring implemented by Advait Labs cut our CAC in half while doubling our enterprise demo booking rate. Steve Jobs level of strategy and execution!"',
+    name: 'David K. Chen',
+    role: 'Founder at SaaSify AI',
+    avatar: '/images/avatar/avatar-4.svg',
   },
   {
     id: 5,
-    title: 'Perfect choice to speed up your work!',
+    title: 'Data-driven marketing that guarantees real results.',
     quote:
-      '"If you are looking for a way to simplify and speed up your work using a great dashboard design, Horizon UI is the right product for you. Its combination of elements and design will fit any use case that you need."',
-    name: 'Rares Toma',
-    role: 'Managing Partner at Loopple',
-    avatar: '/images/avatars/avatar-5.svg',
+      '"If you are looking for an agency that delivers real ROI rather than vanity metrics, Advait Labs is the right partner. Their predictive AI models deliver actionable insights and clear growth trajectories every week."',
+    name: 'Sophia Martinez',
+    role: 'Marketing Director at RetailPulse',
+    avatar: '/images/avatar/avatar-1.svg',
   },
   {
     id: 6,
-    title: 'Really impressed by the level of quality.',
+    title: 'High-impact strategy and flawless execution.',
     quote:
-      '"AppSeed uses the products crafted by Simmmple for more than 1 year. Horizon UI comes with a distinct UI and rich set of components powered by Chakra UI and React. Really impressed by the level of quality."',
-    name: 'Adrian Chirilov',
-    role: 'Chief Executive Officer AppSeed',
-    avatar: '/images/avatars/avatar-6.svg',
+      '"Working with Advait Labs gave us the competitive edge we needed. Their full-funnel marketing, web development, and search strategy positioned us as undisputed market leaders."',
+    name: 'Michael Thorne',
+    role: 'Chief Executive Officer at CloudScale',
+    avatar: '/images/avatar/avatar-2.svg',
   },
 ];
 
@@ -83,7 +83,7 @@ export default function Testimonials() {
             transition={{ duration: 0.5 }}
             className="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#7551FF] mb-3 block"
           >
-            WHAT PEOPLE SAY
+            MEET THE TEAM
           </motion.span>
 
           <motion.h2
@@ -91,9 +91,9 @@ export default function Testimonials() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#1B2559] tracking-tight max-w-3xl leading-[1.18]"
+            className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#1B2559] tracking-tight max-w-4xl leading-[1.18]"
           >
-            Trusted by 30,000 developers worldwide
+            The Marketing Team Your U.S. Business Actually Wants to Work With
           </motion.h2>
 
           <motion.p
@@ -101,9 +101,9 @@ export default function Testimonials() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-horizonGray-400 text-sm sm:text-base max-w-2xl mx-auto mt-4 font-normal leading-relaxed"
+            className="text-horizonGray-400 text-sm sm:text-base max-w-3xl mx-auto mt-4 font-normal leading-relaxed"
           >
-            Thousands of lovers. Developers, designers, startups and many companies from all around the world use and love Horizon. If you don't believe our words, you may trust their testimonials!
+            Advait Labs is a senior-first digital marketing and software studio built for ambitious U.S. companies. Every account is led by experienced specialists who have driven growth inside global agencies—and that experience shows in the strategy, execution, and quality of the work. Our leadership stays closely involved in every engagement, ensuring clear direction, consistent standards, and strong delivery from kick-off through launch.
           </motion.p>
         </div>
 
@@ -194,7 +194,7 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Bottom Dark Banner: Corporate Version Banner */}
+        {/* Bottom Dark Banner: Enterprise Growth Consultation Banner */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -209,31 +209,31 @@ export default function Testimonials() {
             {/* Left Content */}
             <div className="lg:col-span-6 space-y-4">
               <span className="text-xs font-bold uppercase tracking-widest text-[#7551FF] block">
-                HORIZON UI DEFAULT
+                ENTERPRISE MARKETING SOLUTIONS
               </span>
 
               <h3 className="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
-                Looking for the Corporate version of Horizon UI?
+                Ready to Scale Your Brand with AI Digital Marketing?
               </h3>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-md">
-                Expand your business/project horizons and try our much serious and elegant version of Horizon!
+                Schedule a 1-on-1 strategy session with our senior AI growth strategists and discover custom marketing roadmaps built for your business.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-3 pt-4">
                 <Link
-                  href="#pricing"
+                  href="#cta"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-7 py-3.5 rounded-full bg-[#7551FF] hover:bg-[#5E3BEE] text-white text-sm font-bold transition-all duration-300 shadow-lg shadow-[#7551FF]/40 cursor-pointer"
                 >
-                  <span>Explore Horizon Corporate</span>
+                  <span>Book Strategy Call</span>
                   <ChevronRight className="w-4 h-4" />
                 </Link>
 
                 <Link
-                  href="#dashboard"
+                  href="#features"
                   className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-transparent hover:bg-white/10 text-white border border-slate-700 text-sm font-bold transition-all duration-300 cursor-pointer"
                 >
-                  See live preview
+                  Explore Solutions
                 </Link>
               </div>
             </div>
@@ -248,8 +248,8 @@ export default function Testimonials() {
                 </div>
                 <div className="relative w-full aspect-[16/10] rounded-lg overflow-hidden">
                   <Image
-                    src="/images/hero/hero-presentation.png"
-                    alt="Horizon Corporate Dashboard Preview"
+                    src="/images/features/us-advait-extend-team.png"
+                    alt="Advait Labs Extended Senior Team Banner"
                     fill
                     className="object-cover"
                   />

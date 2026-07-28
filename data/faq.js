@@ -1,68 +1,62 @@
 export const faqData = [
   {
     id: 1,
-    question: 'Why do I need a premium React admin template?',
+    question: 'How does Advait Labs\' overnight execution model work?',
     answer:
-      'Using a premium React admin template saves you hundreds of hours of design and development time. You get pre-built, responsive, and customizable components and page templates built with best practices so you can launch your web app 10X faster.',
+      'You brief our senior team at the end of your business day in New York or Austin (ET). Our dedicated engineering and marketing team in IST executes overnight so that completed ad campaigns, web builds, and optimization reports are delivered to your inbox by morning.',
   },
   {
     id: 2,
-    question: 'What are the differences between the licenses from the pricing section?',
+    question: 'What is AI SEO and how does the CITE™ Framework work?',
     answer:
-      'The Personal License covers solo developers/designers working on single projects. The Teams License supports up to 10 developers in your team or company with 24 months of priority support. The Enterprise License covers unlimited developers and large-scale commercial deployments.',
+      'AI SEO ensures your brand is cited and named when potential buyers ask AI search engines like ChatGPT, Perplexity, Gemini, and Google AI Overviews. Our CITE™ Framework earns citations through answer-built content, clear entity identity, off-site trust building, and cross-engine evidence tracking.',
   },
   {
     id: 3,
-    question: 'What is the difference between the Free and the PRO versions?',
+    question: 'How does Advait Labs optimize paid ad campaigns for maximum ROAS?',
     answer:
-      'The Free version offers basic dashboard components and pages to get started. Horizon UI PRO includes over 400+ premium components, 44+ fully coded desktop & mobile page templates, dark mode customizers, premium support, and lifetime updates.',
+      'We optimize paid media campaigns across Google Ads, Meta, and LinkedIn directly to cost-per-lead (CPL) and bottom-line revenue rather than vanity click metrics. Our certified specialists manage campaigns daily to achieve scalable, high-ROI growth.',
   },
   {
     id: 4,
-    question: 'How do I access updates after purchasing?',
+    question: 'What growth services are included under one roof?',
     answer:
-      'All purchases include lifetime access to future updates. Whenever a new version or component is released, you can log in to your account dashboard or repository to download the latest updates for free.',
+      'Advait Labs is a full-service growth studio offering Digital Marketing, Technical SEO, AI SEO (ChatGPT/Perplexity), Paid PPC Management, Web Development, Web Design & CRO, and Ecommerce scaling.',
   },
   {
     id: 5,
-    question: 'How many developers can access the product?',
+    question: 'How do we track campaign performance and revenue attribution?',
     answer:
-      'Access depends on your license type: Personal allows 1 developer, Teams allows up to 10 developers, and Enterprise allows unlimited developers across your organization.',
+      'You receive 24/7 access to your real-time client analytics dashboard, featuring multi-touch revenue attribution, blended CAC tracking, live keyword rankings, and transparent ROI metrics.',
   },
   {
     id: 6,
-    question: 'How can I upgrade to a other license?',
+    question: 'What industry verticals do you specialize in?',
     answer:
-      'You can upgrade your license at any time by contacting our support team or visiting your account portal. You will only pay the price difference between your current license and the upgraded license.',
+      'We specialize in high-growth U.S. markets including B2B SaaS, E-Commerce, Healthcare/MedTech, FinTech, and Enterprise B2B Services.',
   },
   {
     id: 7,
-    question: 'Can I use Horizon UI PRO in an open source project?',
+    question: 'How fast can we onboard with Advait Labs?',
     answer:
-      'Horizon UI PRO components cannot be redistributed in public open-source projects or repositories where the source code is freely downloadable. However, you can use the Free version of Horizon UI for open-source projects.',
+      'Onboarding takes less than 5 business days. After your strategy audit, we integrate with your channels, assign your dedicated growth team, and launch your first campaign sprint.',
   },
   {
     id: 8,
-    question: 'How does premium support work?',
+    question: 'Do we need to sign long-term contract lock-ins?',
     answer:
-      'Premium support gives you priority access to our core engineering team via Discord community channels and direct contact email. We assist with component integration, bug reports, and customization guidance.',
+      'No. We offer flexible monthly retainers as well as enterprise partnerships aligned with shared revenue growth targets. You stay with us because of consistent, measurable performance.',
   },
   {
     id: 9,
-    question: 'Is there a Figma version of Horizon UI PRO?',
+    question: 'How do we communicate with our growth team?',
     answer:
-      'Yes! Horizon UI PRO includes a matching Figma design system file with auto-layout, variants, light & dark modes, and full component libraries designed to mirror the React code perfectly.',
+      'Every client gets a dedicated senior growth manager, a private Slack channel for rapid daily communication, weekly strategy video calls, and video walkthrough updates.',
   },
   {
     id: 10,
-    question: 'What does "lifetime access" mean?',
+    question: 'How do I book a free marketing & technology audit?',
     answer:
-      'Lifetime access means you pay once and own the template forever. There are no recurring subscription fees, and you receive lifetime access to new feature releases and updates.',
-  },
-  {
-    id: 11,
-    question: 'Are there some tutorials?',
-    answer:
-      'Yes, we provide extensive online documentation, step-by-step video tutorials, component usage guides, and starter code sandbox examples to help you get up and running quickly.',
+      'Click "Book a Free Audit" anywhere on our site. Our senior strategists will analyze your ad accounts, SEO health, and web funnels with zero obligation.',
   },
 ];

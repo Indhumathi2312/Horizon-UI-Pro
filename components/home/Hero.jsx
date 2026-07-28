@@ -17,17 +17,29 @@ export default function Hero() {
 
       <Container className="relative z-10">
         <div className="flex flex-col items-center text-center max-w-5xl mx-auto">
-          {/* Main Headline with Rainbow Bar */}
+          {/* Top Banner Tagline */}
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-white text-xs font-bold uppercase tracking-widest mb-6"
+          >
+            <span>ENGINEERED TO SCALE</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="text-white/60 font-normal">BUILT TO ACCELERATE U.S. GROWTH</span>
+          </motion.div>
+
+          {/* Main Headline */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-tight text-white leading-[1.15] max-w-5xl"
+            className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.12] max-w-5xl"
           >
-            The ultimate React admin template for building web apps{' '}
+            Advait Labs is a senior growth &amp; technology studio for{' '}
             <span className="relative inline-block mt-1 sm:mt-2">
-              <span className="text-white">10X faster</span>
-              <span className="block h-1 sm:h-1.5 w-full bg-gradient-to-r from-blue-500 via-purple-500 to-amber-400 rounded-full mt-1.5 sm:mt-2" />
+              <span className="text-[#A855F7]">ambitious U.S. companies.</span>
+              <span className="block h-1 sm:h-1.5 w-full bg-gradient-to-r from-purple-500 via-indigo-500 to-amber-400 rounded-full mt-1.5 sm:mt-2" />
             </span>
           </motion.h1>
 
@@ -36,10 +48,22 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="text-sm sm:text-base md:text-lg lg:text-xl text-horizonGray-300 max-w-3xl mx-auto mt-6 mb-10 leading-relaxed font-normal"
+            className="text-sm sm:text-base md:text-lg lg:text-xl text-horizonGray-300 max-w-3xl mx-auto mt-6 mb-8 leading-relaxed font-normal"
           >
-            Join over 30,000+ developers and create your fully-functional web app 10X faster within hours, with the trendiest React Admin Template for Chakra UI, Tailwind CSS, NextJS &amp; Figma.
+            We run your marketing, build your websites and software, and tie every effort to measurable revenue. You get top-agency operators, U.S.-calibre work, and consistent execution that keeps moving while you sleep.
           </motion.p>
+
+          {/* Timezone Advantage Banner */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="inline-flex flex-col sm:flex-row items-center gap-2 bg-[#111C44] border border-slate-700/60 px-6 py-3 rounded-2xl text-xs sm:text-sm text-slate-300 mb-8 max-w-2xl"
+          >
+            <span className="font-bold text-white uppercase tracking-wider">Your Extended Team · IST ⇄ Your Desk · ET</span>
+            <span className="hidden sm:inline text-slate-500">&bull;</span>
+            <span>The ~10-hour gap is not a bug. It is the product. You brief at end of day; it's done by morning.</span>
+          </motion.div>
 
           {/* CTA Buttons */}
           <motion.div
@@ -49,18 +73,18 @@ export default function Hero() {
             className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto mb-14"
           >
             <Link
-              href="#pricing"
+              href="#cta"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-8 py-4 rounded-full bg-[#7551FF] hover:bg-[#5E3BEE] text-white text-base font-bold transition-all duration-300 shadow-lg shadow-[#7551FF]/40 cursor-pointer"
             >
-              <span>Get started with PRO</span>
+              <span>Book a Free Audit</span>
               <ChevronRight className="w-4 h-4" />
             </Link>
 
             <Link
-              href="#dashboard"
+              href="#workflow"
               className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full border border-white/20 hover:border-white/40 bg-transparent hover:bg-white/5 text-white text-base font-bold transition-all duration-300 cursor-pointer"
             >
-              See live preview
+              Why Advait Labs
             </Link>
           </motion.div>
         </div>
@@ -73,13 +97,44 @@ export default function Hero() {
           className="relative w-full max-w-7xl mx-auto my-8 sm:my-14 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl shadow-brand-500/20"
         >
           <Image
-            src="/images/hero/hero-presentation.png"
-            alt="Horizon UI Pro Dashboard Presentation"
+            src="/images/hero/hero-marketing.png"
+            alt="Advait Labs AI Digital Marketing & Analytics Dashboard"
             width={1536}
             height={864}
             className="w-full h-auto object-cover rounded-2xl sm:rounded-3xl border border-white/10"
             priority
           />
+        </motion.div>
+
+        {/* 7 Services Pills Bar from https://usa.advaitlabs.com/ */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="flex flex-wrap items-center justify-center gap-2.5 max-w-5xl mx-auto mb-6"
+        >
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            ⚡ Digital Marketing
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            🎯 SEO Strategy
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-purple-500/50 text-[#A855F7] text-xs font-bold hover:bg-[#7551FF] hover:text-white transition-colors">
+            🤖 AI SEO (CITE™ Framework)
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            📈 Google Ads / PPC
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            💻 Web Development
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            🎨 Web Design &amp; CRO
+          </a>
+          <a href="#features" className="px-4 py-2 rounded-full bg-[#111C44] border border-slate-700/60 text-white text-xs font-bold hover:bg-[#7551FF] transition-colors">
+            🛍️ Ecommerce
+          </a>
         </motion.div>
 
         {/* Trusted Companies & Social Proof */}
@@ -91,7 +146,7 @@ export default function Hero() {
           className="mt-16 sm:mt-24 text-center"
         >
           <h3 className="text-xs sm:text-sm font-bold tracking-widest uppercase text-white/90 mb-8 sm:mb-10">
-            JOIN 30,000+ DEVELOPERS &amp; BUSINESSES THAT USE HORIZON UI
+            TRUSTED BY 500+ ENTERPRISE BRANDS &amp; FAST-GROWING STARTUPS
           </h3>
 
           {/* Company Brand Logos Grid */}
@@ -121,7 +176,7 @@ export default function Hero() {
                 >
                   <Image
                     src={avatar}
-                    alt={`Developer ${idx + 1}`}
+                    alt={`Client ${idx + 1}`}
                     fill
                     className="object-cover"
                   />
@@ -135,9 +190,9 @@ export default function Hero() {
                   <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
                 ))}
               </div>
-              <span className="text-white font-bold text-sm sm:text-base">4.8</span>
+              <span className="text-white font-bold text-sm sm:text-base">4.9</span>
               <span className="text-horizonGray-400 text-xs sm:text-sm font-normal">
-                From 260+ reviews
+                From 350+ enterprise reviews
               </span>
             </div>
           </div>
